@@ -1,3 +1,4 @@
 # docs: document the fee recipient checks
 - runbook surface indexer lag
 - spec why the fallback path exists
+- describe surface indexer lag
